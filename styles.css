@@ -27,3 +27,98 @@
 @media(max-width:900px){.hero{grid-template-columns:1fr 1fr;padding-left:5%;padding-right:5%}.hero-scene{transform:scale(.86) rotateX(5deg) rotateY(-8deg);transform-origin:center center}.hero-visual{height:440px}}
 @media(max-width:700px){.hero{grid-template-columns:1fr;padding:62px 6% 90px;gap:0}.hero-visual{height:330px;margin-top:4px;overflow:visible}.hero-scene{transform:scale(.68) rotateX(5deg) rotateY(-8deg);transform-origin:top center;width:560px;left:50%;margin-left:-280px}.hero-bottom{bottom:22px}}
 @media(prefers-reduced-motion:no-preference){.hero-scene{animation:sceneFloat 8s ease-in-out infinite}@keyframes sceneFloat{0%,100%{translate:0 0}50%{translate:0 -9px}}}
+
+
+/* =========================================================
+   PROFESSIONAL UPDATE: BRAND, AWARD, HERO LABELS & TREE IMAGE
+   ========================================================= */
+.brand { min-width: 0; }
+.brand > span:last-child { min-width: 0; }
+.brand small, .footer-brand small {
+  max-width: 330px; line-height: 1.35; letter-spacing: .105em;
+  color: #526b5b; font-size: 9px;
+}
+.footer-brand small { color: #b6d2bd; }
+
+.recognition-strip {
+  position: relative; z-index: 5; display: flex; align-items: center;
+  justify-content: center; gap: 22px; padding: 22px 7%;
+  background: linear-gradient(115deg, #fff, #f0f7e9);
+  border-top: 1px solid #e4eddd; border-bottom: 1px solid #dce8d4;
+}
+.recognition-seal {
+  flex: 0 0 68px; width: 68px; height: 68px; display: grid; place-items: center;
+  position: relative; border-radius: 50%; color: #fff;
+  background: radial-gradient(circle, #fff 48%, #d8edb8 49%, #76a83c 68%, #e5eddd 70%);
+  border: 3px solid #86b84a; box-shadow: 0 5px 14px #183d201c;
+}
+.seal-stars {
+  position: absolute; top: 10px; color: #d4a82b; font-size: 11px; letter-spacing: 1px;
+}
+.seal-check { margin-top: 12px; color: #176039; font-size: 27px; font-weight: 900; }
+.recognition-copy { max-width: 520px; }
+.recognition-kicker {
+  display: block; color: #68983c; font-size: 9px; font-weight: 900;
+  letter-spacing: .18em; margin-bottom: 3px;
+}
+.recognition-copy h2 {
+  margin: 0; color: #173b27; font: 800 clamp(16px, 2vw, 21px)/1.25 Manrope, sans-serif;
+}
+.recognition-copy p { margin: 4px 0 0; color: #66796b; font-size: 12px; }
+.recognition-brand {
+  margin-left: auto; padding-left: 24px; border-left: 1px solid #d8e5d1;
+  text-align: left; white-space: nowrap;
+}
+.recognition-brand strong {
+  display: block; color: #1762a0; font: 800 22px/1.1 Manrope, sans-serif; letter-spacing: -.04em;
+}
+.recognition-brand sup { font-size: 9px; }
+.recognition-brand span {
+  display: block; margin-top: 5px; color: #628b3b; font-size: 9px;
+  font-weight: 900; letter-spacing: .13em;
+}
+
+/* Darker, larger, readable service labels below the hero. */
+.hero-bottom {
+  left: 5%; right: 5%; justify-content: center; flex-wrap: wrap;
+  gap: 13px 17px; padding: 13px 20px; border: 1px solid #ffffff30;
+  border-radius: 14px; background: #032d1fdf; color: #f1f8e9;
+  box-shadow: 0 10px 28px #00190f55; font-size: 11px; line-height: 1.4;
+  letter-spacing: .12em;
+}
+.hero-bottom i { flex: 0 0 5px; height: 5px; background: #a7e34e; }
+
+/* Tree & hedge service card image. */
+.service-card-tree { padding-top: 0; }
+.service-card-photo {
+  position: relative; height: 155px; margin: 0 -27px 22px; overflow: hidden;
+  background: linear-gradient(135deg, #174d2e, #a8c78b);
+}
+.service-card-photo img {
+  display: block; width: 100%; height: 100%; object-fit: cover; object-position: center 42%;
+}
+.service-card-photo span {
+  position: absolute; left: 12px; bottom: 11px; padding: 7px 11px;
+  border-radius: 99px; color: #fff; background: #063b25e8;
+  font-size: 10px; font-weight: 800; letter-spacing: .03em;
+}
+.service-card-tree .service-icon { margin-top: 0; }
+
+@media (max-width: 700px) {
+  .brand small, .footer-brand small {
+    max-width: 190px; font-size: 8px; letter-spacing: .07em;
+  }
+  .recognition-strip { justify-content: flex-start; gap: 12px; padding: 17px 5%; }
+  .recognition-seal { flex-basis: 54px; width: 54px; height: 54px; }
+  .seal-stars { top: 7px; font-size: 8px; }
+  .seal-check { font-size: 22px; margin-top: 10px; }
+  .recognition-copy { flex: 1; min-width: 0; }
+  .recognition-copy h2 { font-size: 14px; }
+  .recognition-copy p { font-size: 10px; }
+  .recognition-brand { display: none; }
+  .hero-bottom {
+    left: 5%; right: 5%; bottom: 13px; gap: 8px 10px;
+    padding: 10px 9px; font-size: 9px; letter-spacing: .07em;
+  }
+  .service-card-photo { height: 165px; margin-left: -27px; margin-right: -27px; }
+}
