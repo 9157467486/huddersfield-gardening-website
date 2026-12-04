@@ -515,7 +515,7 @@ function addMessage(message, sender = "bot") {
 const chatbotAnswers = {
 
     greeting:
-        "Hello! Welcome to Huddersfield Gardening, Driveway and Patio Cleaning Service. How can we help you today?",
+        "Hello! Welcome to Huddersfield Gardening & Exterior, Driveway and Patio Cleaning. How can we help you today?",
 
     services:
         `We provide a range of outdoor property services:
